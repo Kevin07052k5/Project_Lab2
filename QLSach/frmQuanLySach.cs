@@ -13,7 +13,6 @@ namespace QLSach
             InitializeComponent();
         }
 
-        // Sự kiện khi mở Form Quản Lý Sách
         private void frmQuanLySach_Load(object sender, EventArgs e)
         {
             try
@@ -28,7 +27,6 @@ namespace QLSach
             }
         }
 
-        // Lấy danh sách loại sách đổ vào ComboBox
         private void LoadTheLoai()
         {
             using (var db = new QLSachDbContext())
@@ -40,7 +38,6 @@ namespace QLSach
             }
         }
 
-        // Lấy danh sách sách kèm tên thể loại đổ lên DataGridView
         private void LoadDuLieu()
         {
             using (var db = new QLSachDbContext())
@@ -61,7 +58,6 @@ namespace QLSach
             }
         }
 
-        // Đổi tiêu đề cột sang tiếng Việt
         private void DoiTenCotTiengViet()
         {
             if (dgvSach.Columns["MaSach"] != null)
@@ -74,7 +70,6 @@ namespace QLSach
                 dgvSach.Columns["TenLoai"].HeaderText = "Thể loại";
         }
 
-        // Làm mới các ô nhập liệu về trạng thái ban đầu
         private void ResetForm()
         {
             txtMaSach.Clear();
@@ -87,7 +82,6 @@ namespace QLSach
             txtMaSach.Focus();
         }
 
-        // Khi click vào 1 dòng trên DataGridView thì hiển thị ngược lại các ô nhập
         private void dgvSach_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             try
@@ -115,7 +109,6 @@ namespace QLSach
             }
         }
 
-        // Kiểm tra dữ liệu hợp lệ trước khi Thêm hoặc Sửa
         private bool KiemTraDuLieu(out int namXB)
         {
             namXB = 0;
@@ -143,7 +136,6 @@ namespace QLSach
             return true;
         }
 
-        // Xử lý nút Thêm sách mới
         private void btnThem_Click(object sender, EventArgs e)
         {
             try
@@ -155,7 +147,6 @@ namespace QLSach
 
                 using (var db = new QLSachDbContext())
                 {
-                    // Kiểm tra trùng mã sách
                     var sachTonTai = db.Saches.FirstOrDefault(s => s.MaSach == maSach);
                     if (sachTonTai != null)
                     {
@@ -185,7 +176,6 @@ namespace QLSach
             }
         }
 
-        // Xử lý nút Sửa thông tin sách
         private void btnSua_Click(object sender, EventArgs e)
         {
             try
@@ -221,7 +211,6 @@ namespace QLSach
             }
         }
 
-        // Xử lý nút Xóa sách
         private void btnXoa_Click(object sender, EventArgs e)
         {
             try
@@ -260,7 +249,6 @@ namespace QLSach
             }
         }
 
-        // Tìm kiếm trực tiếp theo Mã sách, Tên sách hoặc Năm xuất bản
         private void txtTimKiem_TextChanged(object sender, EventArgs e)
         {
             try
@@ -300,7 +288,6 @@ namespace QLSach
             }
         }
 
-        // Mở Form Thống kê sách theo năm (phím tắt Ctrl + P)
         private void mnuThongKeSach_Click(object sender, EventArgs e)
         {
             frmThongKe frm = new frmThongKe();

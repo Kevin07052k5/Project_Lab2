@@ -7,7 +7,6 @@ namespace QLSach.Models
         public DbSet<LoaiSach> LoaiSaches { get; set; }
         public DbSet<Sach> Saches { get; set; }
 
-        // Cấu hình chuỗi kết nối SQL Server
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
             if (!optionsBuilder.IsConfigured)
@@ -16,7 +15,6 @@ namespace QLSach.Models
             }
         }
 
-        // Tạo dữ liệu mẫu ban đầu (Seed Data) khi chạy Update-Database
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);

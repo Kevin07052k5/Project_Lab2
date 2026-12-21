@@ -54,10 +54,12 @@ namespace QLSach
             // 
             // menuStrip1
             // 
+            menuStrip1.ImageScalingSize = new Size(20, 20);
             menuStrip1.Items.AddRange(new ToolStripItem[] { mnuThongKe });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
-            menuStrip1.Size = new Size(920, 24);
+            menuStrip1.Padding = new Padding(7, 3, 0, 3);
+            menuStrip1.Size = new Size(1051, 30);
             menuStrip1.TabIndex = 0;
             menuStrip1.Text = "menuStrip1";
             // 
@@ -65,14 +67,14 @@ namespace QLSach
             // 
             mnuThongKe.DropDownItems.AddRange(new ToolStripItem[] { mnuThongKeSach });
             mnuThongKe.Name = "mnuThongKe";
-            mnuThongKe.Size = new Size(68, 20);
+            mnuThongKe.Size = new Size(84, 24);
             mnuThongKe.Text = "Thống kê";
             // 
             // mnuThongKeSach
             // 
             mnuThongKeSach.Name = "mnuThongKeSach";
             mnuThongKeSach.ShortcutKeys = Keys.Control | Keys.P;
-            mnuThongKeSach.Size = new Size(242, 22);
+            mnuThongKeSach.Size = new Size(303, 26);
             mnuThongKeSach.Text = "Thống kê sách theo năm";
             mnuThongKeSach.Click += mnuThongKeSach_Click;
             // 
@@ -81,9 +83,9 @@ namespace QLSach
             lblTieuDe.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             lblTieuDe.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
             lblTieuDe.ForeColor = Color.Blue;
-            lblTieuDe.Location = new Point(12, 30);
+            lblTieuDe.Location = new Point(14, 40);
             lblTieuDe.Name = "lblTieuDe";
-            lblTieuDe.Size = new Size(896, 42);
+            lblTieuDe.Size = new Size(1024, 56);
             lblTieuDe.TabIndex = 1;
             lblTieuDe.Text = "Quản Lý Thông Tin Sách";
             lblTieuDe.TextAlign = ContentAlignment.MiddleCenter;
@@ -98,9 +100,11 @@ namespace QLSach
             grpThongTinSach.Controls.Add(txtNamXB);
             grpThongTinSach.Controls.Add(lblTheLoai);
             grpThongTinSach.Controls.Add(cmbTheLoai);
-            grpThongTinSach.Location = new Point(16, 86);
+            grpThongTinSach.Location = new Point(18, 115);
+            grpThongTinSach.Margin = new Padding(3, 4, 3, 4);
             grpThongTinSach.Name = "grpThongTinSach";
-            grpThongTinSach.Size = new Size(310, 225);
+            grpThongTinSach.Padding = new Padding(3, 4, 3, 4);
+            grpThongTinSach.Size = new Size(354, 300);
             grpThongTinSach.TabIndex = 2;
             grpThongTinSach.TabStop = false;
             grpThongTinSach.Text = "Thông tin sách";
@@ -108,57 +112,60 @@ namespace QLSach
             // lblMaSach
             // 
             lblMaSach.AutoSize = true;
-            lblMaSach.Location = new Point(16, 36);
+            lblMaSach.Location = new Point(18, 48);
             lblMaSach.Name = "lblMaSach";
-            lblMaSach.Size = new Size(54, 15);
+            lblMaSach.Size = new Size(66, 20);
             lblMaSach.TabIndex = 0;
             lblMaSach.Text = "Mã sách:";
             // 
             // txtMaSach
             // 
-            txtMaSach.Location = new Point(95, 33);
+            txtMaSach.Location = new Point(109, 44);
+            txtMaSach.Margin = new Padding(3, 4, 3, 4);
             txtMaSach.Name = "txtMaSach";
-            txtMaSach.Size = new Size(195, 23);
+            txtMaSach.Size = new Size(222, 27);
             txtMaSach.TabIndex = 1;
             // 
             // lblTenSach
             // 
             lblTenSach.AutoSize = true;
-            lblTenSach.Location = new Point(16, 78);
+            lblTenSach.Location = new Point(18, 104);
             lblTenSach.Name = "lblTenSach";
-            lblTenSach.Size = new Size(57, 15);
+            lblTenSach.Size = new Size(70, 20);
             lblTenSach.TabIndex = 2;
             lblTenSach.Text = "Tên Sách:";
             // 
             // txtTenSach
             // 
-            txtTenSach.Location = new Point(95, 75);
+            txtTenSach.Location = new Point(109, 100);
+            txtTenSach.Margin = new Padding(3, 4, 3, 4);
             txtTenSach.Name = "txtTenSach";
-            txtTenSach.Size = new Size(195, 23);
+            txtTenSach.Size = new Size(222, 27);
             txtTenSach.TabIndex = 3;
             // 
             // lblNamXB
             // 
             lblNamXB.AutoSize = true;
-            lblNamXB.Location = new Point(16, 120);
+            lblNamXB.Location = new Point(18, 160);
             lblNamXB.Name = "lblNamXB";
-            lblNamXB.Size = new Size(53, 15);
+            lblNamXB.Size = new Size(66, 20);
             lblNamXB.TabIndex = 4;
             lblNamXB.Text = "Năm XB:";
             // 
             // txtNamXB
             // 
-            txtNamXB.Location = new Point(95, 117);
+            txtNamXB.Location = new Point(109, 156);
+            txtNamXB.Margin = new Padding(3, 4, 3, 4);
             txtNamXB.Name = "txtNamXB";
-            txtNamXB.Size = new Size(195, 23);
+            txtNamXB.Size = new Size(222, 27);
             txtNamXB.TabIndex = 5;
             // 
             // lblTheLoai
             // 
             lblTheLoai.AutoSize = true;
-            lblTheLoai.Location = new Point(16, 162);
+            lblTheLoai.Location = new Point(18, 216);
             lblTheLoai.Name = "lblTheLoai";
-            lblTheLoai.Size = new Size(52, 15);
+            lblTheLoai.Size = new Size(65, 20);
             lblTheLoai.TabIndex = 6;
             lblTheLoai.Text = "Thể loại:";
             // 
@@ -166,16 +173,18 @@ namespace QLSach
             // 
             cmbTheLoai.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbTheLoai.FormattingEnabled = true;
-            cmbTheLoai.Location = new Point(95, 159);
+            cmbTheLoai.Location = new Point(109, 212);
+            cmbTheLoai.Margin = new Padding(3, 4, 3, 4);
             cmbTheLoai.Name = "cmbTheLoai";
-            cmbTheLoai.Size = new Size(195, 23);
+            cmbTheLoai.Size = new Size(222, 28);
             cmbTheLoai.TabIndex = 7;
             // 
             // btnThem
             // 
-            btnThem.Location = new Point(16, 330);
+            btnThem.Location = new Point(18, 440);
+            btnThem.Margin = new Padding(3, 4, 3, 4);
             btnThem.Name = "btnThem";
-            btnThem.Size = new Size(92, 34);
+            btnThem.Size = new Size(105, 45);
             btnThem.TabIndex = 3;
             btnThem.Text = "Thêm";
             btnThem.UseVisualStyleBackColor = true;
@@ -183,9 +192,10 @@ namespace QLSach
             // 
             // btnSua
             // 
-            btnSua.Location = new Point(125, 330);
+            btnSua.Location = new Point(143, 440);
+            btnSua.Margin = new Padding(3, 4, 3, 4);
             btnSua.Name = "btnSua";
-            btnSua.Size = new Size(92, 34);
+            btnSua.Size = new Size(105, 45);
             btnSua.TabIndex = 4;
             btnSua.Text = "Sửa";
             btnSua.UseVisualStyleBackColor = true;
@@ -193,9 +203,10 @@ namespace QLSach
             // 
             // btnXoa
             // 
-            btnXoa.Location = new Point(234, 330);
+            btnXoa.Location = new Point(267, 440);
+            btnXoa.Margin = new Padding(3, 4, 3, 4);
             btnXoa.Name = "btnXoa";
-            btnXoa.Size = new Size(92, 34);
+            btnXoa.Size = new Size(105, 45);
             btnXoa.TabIndex = 5;
             btnXoa.Text = "Xóa";
             btnXoa.UseVisualStyleBackColor = true;
@@ -205,19 +216,20 @@ namespace QLSach
             // 
             lblTimKiem.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             lblTimKiem.AutoSize = true;
-            lblTimKiem.Location = new Point(575, 92);
+            lblTimKiem.Location = new Point(657, 123);
             lblTimKiem.Name = "lblTimKiem";
-            lblTimKiem.Size = new Size(59, 15);
+            lblTimKiem.Size = new Size(73, 20);
             lblTimKiem.TabIndex = 6;
             lblTimKiem.Text = "Tìm kiếm:";
             // 
             // txtTimKiem
             // 
             txtTimKiem.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            txtTimKiem.Location = new Point(645, 89);
+            txtTimKiem.Location = new Point(737, 119);
+            txtTimKiem.Margin = new Padding(3, 4, 3, 4);
             txtTimKiem.Name = "txtTimKiem";
             txtTimKiem.PlaceholderText = "Nhập mã, tên hoặc năm XB...";
-            txtTimKiem.Size = new Size(259, 23);
+            txtTimKiem.Size = new Size(295, 27);
             txtTimKiem.TabIndex = 7;
             txtTimKiem.TextChanged += txtTimKiem_TextChanged;
             // 
@@ -227,20 +239,22 @@ namespace QLSach
             dgvSach.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgvSach.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvSach.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvSach.Location = new Point(344, 122);
+            dgvSach.Location = new Point(393, 163);
+            dgvSach.Margin = new Padding(3, 4, 3, 4);
             dgvSach.MultiSelect = false;
             dgvSach.Name = "dgvSach";
             dgvSach.ReadOnly = true;
+            dgvSach.RowHeadersWidth = 51;
             dgvSach.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvSach.Size = new Size(560, 340);
+            dgvSach.Size = new Size(640, 453);
             dgvSach.TabIndex = 8;
             dgvSach.CellClick += dgvSach_CellClick;
             // 
             // frmQuanLySach
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(920, 480);
+            ClientSize = new Size(1051, 640);
             Controls.Add(dgvSach);
             Controls.Add(txtTimKiem);
             Controls.Add(lblTimKiem);
@@ -251,6 +265,7 @@ namespace QLSach
             Controls.Add(lblTieuDe);
             Controls.Add(menuStrip1);
             MainMenuStrip = menuStrip1;
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmQuanLySach";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Quản Lý Sách";

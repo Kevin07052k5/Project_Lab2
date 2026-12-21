@@ -13,7 +13,6 @@ namespace QLSach.Models
         [Required, StringLength(50)]
         public string TenLoai { get; set; }
 
-        // Danh sách các cuốn sách thuộc thể loại này
         public virtual ICollection<Sach> Saches { get; set; }
     }
 }

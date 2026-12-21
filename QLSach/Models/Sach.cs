@@ -16,7 +16,6 @@ namespace QLSach.Models
 
         public int MaLoai { get; set; }
 
-        // Khóa ngoại liên kết sang bảng LoaiSach
         [ForeignKey("MaLoai")]
         public virtual LoaiSach LoaiSach { get; set; }
     }

@@ -13,7 +13,6 @@ namespace QLSach
             InitializeComponent();
         }
 
-        // Sự kiện khi mở Form Thống Kê: sắp xếp giảm dần theo Năm XB kèm Tên Loại
         private void frmThongKe_Load(object sender, EventArgs e)
         {
             try
@@ -52,7 +51,6 @@ namespace QLSach
             }
         }
 
-        // Nút quay lại Form Quản Lý Sách
         private void btnBack_Click(object sender, EventArgs e)
         {
             this.Close();
